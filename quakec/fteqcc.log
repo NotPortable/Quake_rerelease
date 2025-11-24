@@ -1,0 +1,19 @@
+Source file: progs.src
+outputfile: ../progs.dat
+compiling defs.qc
+defs.qc:683: error: ":" is not a type
+defs.qc:684: error: ":" is not a type
+defs.qc:749: error: ":" is not a type
+defs.qc:761: error: ":" is not a type
+defs.qc:764: error: ":" is not a type
+defs.qc:767: error: ":" is not a type
+defs.qc:768: error: ":" is not a type
+defs.qc:769: error: ":" is not a type
+defs.qc:770: error: ":" is not a type
+defs.qc:771: error: ":" is not a type
+defs.qc:772: error: ":" is not a type
+
+************ ERROR ************
+Errors have occured
+
+Error in defs.qc on line 772
